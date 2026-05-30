@@ -1,0 +1,55 @@
+```html
+<!DOCTYPE html>
+<html>
+<head>
+    <title>A Question ❤️</title>
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            text-align:center;
+            background:#ffe6f2;
+            margin-top:100px;
+        }
+        button{
+            padding:15px 30px;
+            margin:10px;
+            font-size:20px;
+            border:none;
+            border-radius:10px;
+            cursor:pointer;
+        }
+        #yes{
+            background:#ff4d88;
+            color:white;
+        }
+        #no{
+            background:#ddd;
+        }
+    </style>
+</head>
+<body>
+
+<h1>💖 Will You Marry Me? 💖</h1>
+
+<button id="yes" onclick="yesAnswer()">Yes ❤️</button>
+<button id="no" onmouseover="moveButton()">No 😅</button>
+
+<p id="result"></p>
+
+<script>
+function yesAnswer(){
+    document.getElementById("result").innerHTML =
+    "💍 Yay! You just made me the happiest person alive ❤️";
+}
+
+function moveButton(){
+    let btn = document.getElementById("no");
+    btn.style.position="absolute";
+    btn.style.left=Math.random()*80+"%";
+    btn.style.top=Math.random()*80+"%";
+}
+</script>
+
+</body>
+</html>
+```
